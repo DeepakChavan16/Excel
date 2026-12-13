@@ -78,8 +78,8 @@ How to Use
 6. If you modify or replace the source data, check the table range and
    refresh the Pivot Tables so the dashboard reflects the updated data.
 Repository Contents
-- Excel Sales Dashboard.xlsx -- Excel dashboard workbook.
-- dashboard-preview.png -- dashboard screenshot used in this README.
+- Excel Sales Dashboard.xlsx
+- dashboard-preview.png 
 Project Objective
 The objective of this project is to demonstrate practical Excel data
 analysis and dashboard-building skills by converting raw sales data into
