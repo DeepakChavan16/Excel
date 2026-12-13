@@ -2,13 +2,13 @@ DC Executive Summary & Profitability Dashboard
 An interactive Microsoft Excel dashboard for analyzing sales
 performance, revenue, and profitability across products, sales channels,
 regions, and countries.
+
 Dashboard Preview
 
 <img width="1683" height="860" alt="Excel Sales Dashboard" src="https://github.com/user-attachments/assets/3683bc8f-da7d-4c4a-ade4-329d3f058e22" />
 
  
-Add the dashboard screenshot to the repository and name it
-dashboard-preview.png so the preview appears on GitHub.
+
 
 Project Overview
 This project transforms sales transaction data into an executive-level
@@ -17,13 +17,13 @@ indicators and interactive breakdowns to help users understand sales
 trends and profitability.
 Key Performance Indicators
 The dashboard highlights the following KPIs:
-- Total Revenue -- revenue generated from sales.
-- Total Gross Profit -- revenue remaining after deducting cost of
+- Total Revenue - revenue generated from sales.
+- Total Gross Profit - revenue remaining after deducting cost of
   goods sold.
-- Gross Profit Margin -- gross profit as a percentage of revenue.
-- Total Units Sold -- total quantity of products sold.
-- Total Orders -- number of recorded orders.
-- COGS -- total cost of goods sold.
+- Gross Profit Margin - gross profit as a percentage of revenue.
+- Total Units Sold - total quantity of products sold.
+- Total Orders - number of recorded orders.
+- COGS - total cost of goods sold.
 Dashboard Features
 - Monthly Revenue and Profit Trend: Compares total revenue and
   gross profit across the months.
@@ -84,5 +84,7 @@ Project Objective
 The objective of this project is to demonstrate practical Excel data
 analysis and dashboard-building skills by converting raw sales data into
 an interactive business performance report.
+
 Author
+
 Deepak Chavan
